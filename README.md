@@ -32,7 +32,7 @@ Claude 14%          ← 5-hour utilisation in the menu bar
 ### 1. Clone
 
 ```bash
-git clone https://github.com/eshanb/claude-usage-bar.git
+git clone https://github.com/dascious/claude-usage-bar.git
 cd claude-usage-bar
 ```
 
